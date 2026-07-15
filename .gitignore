@@ -1,0 +1,17 @@
+# Ignore Node modules
+node_modules/
+frontend/node_modules/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore environment files
+.env
+Backend/.env
+
+# Ignore generated history
+Backend/history.json
+
+# Ignore build
+frontend/dist/
